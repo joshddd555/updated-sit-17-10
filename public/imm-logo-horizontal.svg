@@ -1,0 +1,13 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Chevron 1 (Bottom) -->
+  <path d="M 15 70 L 40 45 L 65 70 L 55 80 L 40 65 L 25 80 Z" fill="#000000"/>
+
+  <!-- Chevron 2 (Middle) -->
+  <path d="M 17 50 L 40 27 L 63 50 L 53 60 L 40 47 L 27 60 Z" fill="#000000"/>
+
+  <!-- Chevron 3 (Top) -->
+  <path d="M 20 30 L 40 10 L 60 30 L 50 40 L 40 30 L 30 40 Z" fill="#000000"/>
+
+  <!-- Text: IMM Results -->
+  <text x="85" y="55" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#000000">IMM Results</text>
+</svg>

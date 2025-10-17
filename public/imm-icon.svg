@@ -1,0 +1,10 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bar 1 (Shortest) -->
+  <rect x="30" y="120" width="35" height="50" fill="#000000" rx="4"/>
+
+  <!-- Bar 2 (Medium) -->
+  <rect x="75" y="85" width="35" height="85" fill="#000000" rx="4"/>
+
+  <!-- Bar 3 (Tallest) -->
+  <rect x="120" y="50" width="35" height="120" fill="#000000" rx="4"/>
+</svg>
